@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sombra suave detrás del televisor -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M35,27 h38 a12,12 0 0 1 12,12 v14 a12,12 0 0 1 -12,12 h-38 a12,12 0 0 1 -12,-12 v-14 a12,12 0 0 1 12,-12 z" />
+
+    <!-- Marco del televisor -->
+    <path
+        android:pathData="M35,24 h38 a12,12 0 0 1 12,12 v14 a12,12 0 0 1 -12,12 h-38 a12,12 0 0 1 -12,-12 v-14 a12,12 0 0 1 12,-12 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="23"
+                android:startY="24"
+                android:endX="85"
+                android:endY="62"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFFF9AB2" />
+                <item android:offset="1" android:color="#FFE05A83" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Brillo superior del marco -->
+    <path
+        android:fillColor="#1FFFFFFF"
+        android:pathData="M35,26 h38 a10,10 0 0 1 9,5 h-56 a10,10 0 0 1 9,-5 z" />
+
+    <!-- Pantalla -->
+    <path
+        android:pathData="M36,30 h36 a7,7 0 0 1 7,7 v12 a7,7 0 0 1 -7,7 h-36 a7,7 0 0 1 -7,-7 v-12 a7,7 0 0 1 7,-7 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="29"
+                android:startY="30"
+                android:endX="79"
+                android:endY="56"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF25121C" />
+                <item android:offset="1" android:color="#FF12080D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Play -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M48,37 L68,45 L48,53 Z" />
+    <path
+        android:fillColor="#FFFFF7F2"
+        android:pathData="M46,35 L66,43 L46,51 Z" />
+
+    <!-- Ondas de transmisión -->
+    <path
+        android:fillColor="#FFF47D9D"
+        android:pathData="M32,78 a3,3 0 1,0 0,6 a3,3 0 1,0 0,-6 z" />
+    <path
+        android:pathData="M38,81 A6,6 0 0 0 32,75"
+        android:strokeColor="#FFF47D9D"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M43,81 A11,11 0 0 0 32,70"
+        android:strokeColor="#FFF47D9D"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M48,81 A16,16 0 0 0 32,65"
+        android:strokeColor="#FFF47D9D"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

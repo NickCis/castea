@@ -1,0 +1,14 @@
+.gradle/
+local.properties
+**/build/
+dist/
+keystore.properties
+keystore/*.jks
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+*.apk
+.kotlin/
